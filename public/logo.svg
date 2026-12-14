@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="navyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#143c68" />
+      <stop offset="100%" stop-color="#0a2544" />
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e" />
+      <stop offset="100%" stop-color="#15803d" />
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e" />
+      <stop offset="100%" stop-color="#16a34a" />
+    </linearGradient>
+    <filter id="subtleDrop" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0a2544" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- Group: Icon Mark -->
+  <g transform="translate(300, 200)" filter="url(#subtleDrop)">
+    <!-- Behind Orbit Arc -->
+    <path d="M -115 -25 C -135 -40 -120 -80 -80 -85 C -20 -92 70 -75 125 -10"
+          fill="none" stroke="url(#greenGrad)" stroke-width="18" stroke-linecap="round" />
+
+    <!-- Digital Data Bytes (Pixels) on Left -->
+    <rect x="-170" y="-80" width="18" height="18" rx="3" fill="#22c55e" />
+    <rect x="-145" y="-80" width="18" height="18" rx="3" fill="#16a34a" />
+    <rect x="-170" y="-55" width="18" height="18" rx="3" fill="#15803d" />
+    <rect x="-145" y="-55" width="18" height="18" rx="3" fill="#22c55e" />
+    <rect x="-170" y="-30" width="18" height="18" rx="3" fill="#16a34a" />
+
+    <!-- Navy Waste Bin Body -->
+    <g id="trashBin">
+      <!-- Lid Handle -->
+      <rect x="-32" y="-120" width="64" height="14" rx="7" fill="url(#navyGrad)" />
+      <!-- Lid Base -->
+      <rect x="-85" y="-104" width="170" height="24" rx="8" fill="url(#navyGrad)" />
+      <!-- Can Body -->
+      <path d="M -72 -76 L -58 64 C -56 82 -40 96 -22 96 L 22 96 C 40 96 56 82 58 64 L 72 -76 Z"
+            fill="url(#navyGrad)" />
+      <!-- Vertical White Ribs/Slits -->
+      <rect x="-42" y="-58" width="12" height="60" rx="6" fill="#ffffff" />
+      <rect x="-6" y="-58" width="12" height="60" rx="6" fill="#ffffff" />
+      <rect x="30" y="-58" width="12" height="60" rx="6" fill="#ffffff" />
+    </g>
+
+    <!-- Front Orbit Loop Swoop -->
+    <path d="M -125 15 C -110 65 -30 92 40 70 C 95 52 135 10 145 -35"
+          fill="none" stroke="url(#greenGrad)" stroke-width="18" stroke-linecap="round" />
+
+    <!-- Location Pin at Top-Right of Orbit -->
+    <g transform="translate(132, -82)">
+      <!-- Map Pin Marker -->
+      <path d="M 0 -36 C -18 -36 -32 -22 -32 -4 C -32 16 0 44 0 44 C 0 44 32 16 32 -4 C 32 -22 18 -36 0 -36 Z"
+            fill="url(#greenGrad)" />
+      <!-- Inner Pin Dot -->
+      <circle cx="0" cy="-6" r="11" fill="#ffffff" />
+    </g>
+
+    <!-- Eco Leaf at Front Right of Can -->
+    <g transform="translate(42, 60) rotate(-15)">
+      <path d="M 0 0 C 45 -40 85 -20 90 25 C 90 60 50 75 0 70 C -10 40 -10 15 0 0 Z"
+            fill="url(#leafGrad)" />
+      <!-- Leaf Vein -->
+      <path d="M 2 55 C 28 42 55 25 80 20"
+            fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 1" opacity="0.9" />
+    </g>
+  </g>
+
+  <!-- Group: Typography -->
+  <!-- "Byte" (Navy) + "Clean" (Green) -->
+  <g transform="translate(300, 435)" text-anchor="middle">
+    <text font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif"
+          font-weight="900" font-size="74" letter-spacing="-1">
+      <tspan fill="#0f2e59" x="-95">Byte</tspan><tspan fill="#16a34a" x="65">Clean</tspan>
+    </text>
+
+    <!-- Tagline: Report. Track. Resolve. -->
+    <text y="58"
+          font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif"
+          font-weight="700" font-size="25" letter-spacing="3" fill="#0f2e59">
+      Report. Track. Resolve.
+    </text>
+  </g>
+</svg>

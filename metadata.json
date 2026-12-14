@@ -1,0 +1,6 @@
+{
+  "name": "CleanTrack — Municipal Garbage Complaint Management System",
+  "description": "Municipal garbage and sanitation complaint management system connecting citizens, municipal staff, and city administration.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
